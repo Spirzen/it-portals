@@ -4,7 +4,7 @@
 
 ## Что это
 
-Monorepo **Astro-порталов** экосистемы «Вселенная IT». Не Docusaurus. Не encyclopedia.
+Monorepo **Astro-порталов** экосистемы «Spirzen». Не Docusaurus. Не encyclopedia.
 
 ## Читать первым
 

@@ -3,7 +3,7 @@
     "version":  "0.1.0",
     "private":  true,
     "type":  "module",
-    "description":  "lab.spirzen.ru — лаборатория IT Universe",
+    "description":  "lab.spirzen.ru — лаборатория Spirzen",
     "scripts":  {
                     "dev":  "astro dev --port 4331",
                     "build":  "astro build",

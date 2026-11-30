@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Общие компоненты, стили и утилиты порталов IT Universe",
+  "description": "Общие компоненты, стили и утилиты порталов Spirzen",
   "exports": {
     "./ecosystem": "./src/ecosystem.mjs",
     "./theme": "./src/theme.js",

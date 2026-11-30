@@ -262,6 +262,22 @@ body {
   color: var(--text-muted);
 }
 
+.hub-school {
+  display: inline-flex;
+  margin-top: 1.15rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  color: #c4b5fd;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.hub-school:hover {
+  border-color: #c4b5fd;
+}
+
 .summary-bar {
   display: flex;
   flex-wrap: wrap;

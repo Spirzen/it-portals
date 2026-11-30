@@ -5,7 +5,7 @@
   }
 
   var portalId = mount.dataset.portalId || 'html';
-  var brandLabel = mount.dataset.brandLabel || 'IT Universe';
+  var brandLabel = mount.dataset.brandLabel || 'Spirzen';
 
   /** @type {{ domains?: Record<string, string>, routes?: Record<string, string>, nav?: { ecosystem?: Array<{ id: string, label: string, hrefKey: string, routeKey?: string, suffix?: string }> } } | null} */
   var config = null;
@@ -66,10 +66,11 @@
     '<span>' +
     brandLabel +
     '</span></a>' +
-    '<nav class="ecosystem-nav__links" aria-label="Экосистема Вселенная IT">' +
+    '<nav class="ecosystem-nav__links" aria-label="Экосистема Spirzen">' +
     linksHtml +
     '</nav>' +
     '<div class="ecosystem-nav__actions">' +
+    '<a class="ecosystem-nav__universe" href="' + ((config.domains && config.domains.universe) || 'https://it-un.ru') + '">Вселенная ИТ</a>' +
     '<button type="button" class="theme-toggle" data-itu-theme-toggle aria-label="Переключить тему">' +
     '<span class="theme-toggle__icon theme-toggle__icon--light" aria-hidden="true">☀</span>' +
     '<span class="theme-toggle__icon theme-toggle__icon--dark" aria-hidden="true">☽</span>' +
