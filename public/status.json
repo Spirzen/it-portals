@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T00:56:24.992Z",
+  "generatedAt": "2026-12-24T06:59:26.440Z",
   "summary": {
     "total": 18,
     "up": 16,
@@ -14,8 +14,8 @@
       "url": "https://spirzen.ru",
       "state": "up",
       "httpStatus": 200,
-      "latency": 415,
-      "checkedAt": "2026-12-24T00:56:23.177Z"
+      "latency": 434,
+      "checkedAt": "2026-12-24T06:59:23.713Z"
     },
     "search": {
       "id": "search",
@@ -23,8 +23,8 @@
       "url": "https://search.spirzen.ru",
       "state": "up",
       "httpStatus": 200,
-      "latency": 332,
-      "checkedAt": "2026-12-24T00:56:23.175Z"
+      "latency": 457,
+      "checkedAt": "2026-12-24T06:59:23.781Z"
     },
     "assets": {
       "id": "assets",
@@ -32,8 +32,8 @@
       "url": "https://assets.spirzen.ru",
       "state": "up",
       "httpStatus": 200,
-      "latency": 551,
-      "checkedAt": "2026-12-24T00:56:23.396Z"
+      "latency": 695,
+      "checkedAt": "2026-12-24T06:59:24.020Z"
     },
     "terms": {
       "id": "terms",
@@ -41,8 +41,8 @@
       "url": "https://terms.spirzen.ru",
       "state": "up",
       "httpStatus": 200,
-      "latency": 523,
-      "checkedAt": "2026-12-24T00:56:23.371Z"
+      "latency": 807,
+      "checkedAt": "2026-12-24T06:59:24.134Z"
     },
     "lab": {
       "id": "lab",
@@ -50,8 +50,8 @@
       "url": "https://lab.spirzen.ru",
       "state": "up",
       "httpStatus": 200,
-      "latency": 724,
-      "checkedAt": "2026-12-24T00:56:23.573Z"
+      "latency": 930,
+      "checkedAt": "2026-12-24T06:59:24.258Z"
     },
     "exam": {
       "id": "exam",
@@ -59,8 +59,8 @@
       "url": "https://exam.spirzen.ru",
       "state": "down",
       "httpStatus": 0,
-      "latency": 2058,
-      "checkedAt": "2026-12-24T00:56:24.909Z"
+      "latency": 2858,
+      "checkedAt": "2026-12-24T06:59:26.186Z"
     },
     "quiz": {
       "id": "quiz",
@@ -68,8 +68,8 @@
       "url": "https://quiz.spirzen.ru",
       "state": "down",
       "httpStatus": 0,
-      "latency": 2059,
-      "checkedAt": "2026-12-24T00:56:24.911Z"
+      "latency": 2855,
+      "checkedAt": "2026-12-24T06:59:26.184Z"
     },
     "kids": {
       "id": "kids",
@@ -77,8 +77,8 @@
       "url": "https://kids.spirzen.ru",
       "state": "up",
       "httpStatus": 200,
-      "latency": 1167,
-      "checkedAt": "2026-12-24T00:56:24.020Z"
+      "latency": 1481,
+      "checkedAt": "2026-12-24T06:59:24.811Z"
     },
     "code": {
       "id": "code",
@@ -86,8 +86,8 @@
       "url": "https://code.spirzen.ru",
       "state": "up",
       "httpStatus": 200,
-      "latency": 1090,
-      "checkedAt": "2026-12-24T00:56:23.945Z"
+      "latency": 1602,
+      "checkedAt": "2026-12-24T06:59:24.932Z"
     },
     "play": {
       "id": "play",
@@ -95,8 +95,8 @@
       "url": "https://play.spirzen.ru",
       "state": "up",
       "httpStatus": 200,
-      "latency": 1359,
-      "checkedAt": "2026-12-24T00:56:24.216Z"
+      "latency": 1842,
+      "checkedAt": "2026-12-24T06:59:25.173Z"
     },
     "html": {
       "id": "html",
@@ -104,8 +104,8 @@
       "url": "https://html.spirzen.ru",
       "state": "up",
       "httpStatus": 200,
-      "latency": 1422,
-      "checkedAt": "2026-12-24T00:56:24.280Z"
+      "latency": 1961,
+      "checkedAt": "2026-12-24T06:59:25.293Z"
     },
     "writer": {
       "id": "writer",
@@ -113,8 +113,8 @@
       "url": "https://writer.spirzen.ru",
       "state": "up",
       "httpStatus": 200,
-      "latency": 1619,
-      "checkedAt": "2026-12-24T00:56:24.478Z"
+      "latency": 2189,
+      "checkedAt": "2026-12-24T06:59:25.522Z"
     },
     "schema": {
       "id": "schema",
@@ -122,8 +122,8 @@
       "url": "https://schema.spirzen.ru",
       "state": "up",
       "httpStatus": 200,
-      "latency": 1669,
-      "checkedAt": "2026-12-24T00:56:24.530Z"
+      "latency": 2273,
+      "checkedAt": "2026-12-24T06:59:25.606Z"
     },
     "sql": {
       "id": "sql",
@@ -131,8 +131,8 @@
       "url": "https://sql.spirzen.ru",
       "state": "up",
       "httpStatus": 200,
-      "latency": 1869,
-      "checkedAt": "2026-12-24T00:56:24.731Z"
+      "latency": 2538,
+      "checkedAt": "2026-12-24T06:59:25.872Z"
     },
     "tools": {
       "id": "tools",
@@ -140,8 +140,8 @@
       "url": "https://tools.spirzen.ru",
       "state": "up",
       "httpStatus": 200,
-      "latency": 1818,
-      "checkedAt": "2026-12-24T00:56:24.681Z"
+      "latency": 2638,
+      "checkedAt": "2026-12-24T06:59:25.972Z"
     },
     "color": {
       "id": "color",
@@ -149,8 +149,8 @@
       "url": "https://color.spirzen.ru",
       "state": "up",
       "httpStatus": 200,
-      "latency": 2115,
-      "checkedAt": "2026-12-24T00:56:24.980Z"
+      "latency": 2789,
+      "checkedAt": "2026-12-24T06:59:26.124Z"
     },
     "random": {
       "id": "random",
@@ -158,8 +158,8 @@
       "url": "https://random.spirzen.ru",
       "state": "up",
       "httpStatus": 200,
-      "latency": 2004,
-      "checkedAt": "2026-12-24T00:56:24.870Z"
+      "latency": 2964,
+      "checkedAt": "2026-12-24T06:59:26.300Z"
     },
     "games": {
       "id": "games",
@@ -167,8 +167,8 @@
       "url": "https://games.spirzen.ru",
       "state": "up",
       "httpStatus": 200,
-      "latency": 2125,
-      "checkedAt": "2026-12-24T00:56:24.992Z"
+      "latency": 3104,
+      "checkedAt": "2026-12-24T06:59:26.440Z"
     }
   }
 }
